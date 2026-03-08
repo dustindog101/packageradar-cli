@@ -1,0 +1,6 @@
+#!/bin/bash
+# Convenience wrapper for package tracker CLI
+# Place this in your PATH or call it directly
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$SCRIPT_DIR/venv/bin/activate"
+python3 "$SCRIPT_DIR/track.py" "$@"
